@@ -2,7 +2,7 @@
 
 ## Overview
 
-_TODO_
+This project aims to investigate traffic accidents in Madrid, Spain, from 2019 to 2025. The data was obtained from Madrid City Council's open data portal.
 
 ## Setup
 
@@ -17,12 +17,16 @@ python scripts/profile_data.py    # writes a data-quality profile to reports/dat
 ## Dataset
 
 - Source: Madrid City Council open data portal (datos.madrid.es), dataset 300228, "Accidentes de tráfico de la Ciudad de Madrid" (Policía Municipal)
-- Geographic coverage: _TODO_
-- Time period: _TODO_
+- Geographic coverage: Madrid, Spain
+- Time period: 01.01.2019 - 31.12.2025
 
 ## Research Questions
 
-- _TODO_
+1.  How have the number of accidents in Madrid changed from 2019 to 2025?
+2.  Are serious accidents concentrated at specific times of day?
+3.  Which districts and specific locations have the most accidents and the most KSI (killer-or-seriously-injured) casualties?
+4.  Which accident types are associated with more severe outcomes?
+5.  Which road users and age groups are most likely to be killed or seriously injured when involved in an accident?
 
 ## Technologies
 
