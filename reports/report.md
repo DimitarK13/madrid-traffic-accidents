@@ -16,7 +16,7 @@ This project analyses traffic accidents recorded by Madrid's Municipal Police (P
 
 1.  How have the number of accidents in Madrid changed from 2019 to 2025?
 2.  Are serious accidents concentrated at specific times of day?
-3.  Which districts and specific locations have the most accidents and the most KSI (killer-or-seriously-injured) casualties?
+3.  Which districts and specific locations have the most accidents and the most KSI (killed-or-seriously-injured) casualties?
 4.  Which accident types are associated with more severe outcomes?
 5.  Which road users and age groups are most likely to be killed or seriously injured when involved in an accident?
 
