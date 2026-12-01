@@ -63,9 +63,9 @@ To answer this question, I looked at the number of accidents, number of serious 
 
 #### Key findings
 
-Pedestrians getting hit by a vehicle result in the most amount of serious accidents - **12.57%** of accidents end up as serious.
+Pedestrians getting hit by a vehicle result in the most amount of serious accidents - **5.51%** of accidents end up as serious.
 
-The second category with highest rate of serious accidents are 'drops' with **3.69%** of accidents being serious.
+The second category with highest rate of serious accidents are 'drops' with **2.62%** of accidents being serious.
 
 ### Which road users and age groups are most likely to be killed or seriously injured when involved in an accident?
 
@@ -89,7 +89,7 @@ The age group with most amount of people involved in accidents are from 25, all 
 1. Overall there seems to be no general trend during the 7 year time period.
 2. The hours with most fatal accidents are mostly concentrated in the later hours of the day.
 3. Chamberi has the highest rate (**3.14%** of accidents being serious), and Barajas has the lowest rate (**1.62%** of accidents being serious).
-4. Pedestrians getting hit by a vehicle result in the most amount of serious accidents - **12.57%** of accidents end up as serious.
+4. Pedestrians getting hit by a vehicle result in the most amount of serious accidents - **5.51%** of accidents end up as serious.
 5. People above 74 years old have the highest rate of serious accidents - involving death or hospitalization for more than 24 hours.
 
 ## 7. Limitations
